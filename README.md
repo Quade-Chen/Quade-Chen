@@ -17,4 +17,4 @@ Python · RAG · Function Calling · Agent 执行循环 · 评测集设计 · Di
 ## 联系
 
 - 邮箱：351912658@qq.com
-- 主页：https://quade-chen.github.io/
+- GitHub：https://github.com/Quade-Chen
